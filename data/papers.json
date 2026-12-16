@@ -23891,5 +23891,303 @@
    "Fairness, bias & robustness"
   ],
   "added": "2026-12-16"
+ },
+ "2612.24295": {
+  "id": "2612.24295",
+  "title": "Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation",
+  "authors": [
+   "Jian Shi",
+   "Biren Xiao",
+   "Xiaopeng Dong",
+   "Junqin Bai",
+   "Pingping Zhang",
+   "Bo Zhang",
+   "Rui Xu",
+   "Haojie Li"
+  ],
+  "summary": "Language-Guided Medical Image Segmentation (LMIS) aims to delineate specific lesions or anatomical structures guided by clinical reports. Existing methods generally encode reports as holistic representations, failing to exploit their inherent anatomical hierarchies. Clinical reports specify \\textit{where} a lesion occurs and \\textit{what} abnormality is present, offering explicit location--abnormality containment priors for precise segmentation. In this work, we propose the Distributional Hyperbolic Alignment Network (DHA-Net), a framework that models cross-modal anatomical hierarchies in hyperbolic space via three modules: (1) the Structured Text Decomposition (STD) module, which disentangles holistic reports into distinct location and abnormality descriptions; (2) the Hyperbolic Hierarchical Alignment (HHA) module, comprising the Relative Hyperbolic Gaussian Aggregation (RHGA) mechanism to formulate decoupled entities as location-anchored hyperbolic pseudo-Gaussian distributions, and the Bures--Wasserstein-inspired Dual Optimal-Transport Alignment Loss (DOTA-Loss) to encourage intra-modal containment and cross-modal semantic alignment; and (3) the Memory-Aware Feature Aggregation (MFA) module, which leverages holistic context to adaptively retrieve the aligned hierarchical semantics and incorporate them into dense predictions. Experiments on the MosMedData+ and QaTa-COV19 datasets demonstrate that DHA-Net achieves state-of-the-art performance. Code is available at https://github.com/anaanaa/DHA-Net",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.24295",
+  "tags": [
+   "Segmentation"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24339": {
+  "id": "2612.24339",
+  "title": "SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment",
+  "authors": [
+   "Jeehyo Jeon",
+   "Sangho Lee",
+   "Yerim Kim",
+   "Joon Seo",
+   "Hyeonji Go",
+   "Kyoung Hee Choi",
+   "Saeim Yoo",
+   "Seong Yeon Park",
+   "Hye Jin Choi",
+   "Jungho Ahn",
+   "Jee Hyun Kim",
+   "Susik Yoon"
+  ],
+  "summary": "Semen analysis serves as the primary diagnostic tool for male infertility, yet the core task of sperm morphology assessment remains a significant clinical bottleneck. Current practices rely on labor-intensive manual screening based on the qualitative WHO strict morphology criteria, which is inherently prone to observer variability and inefficient for large-scale analysis. Existing automated methods fall short of clinical deployment, primarily because they rely on oversimplified, pre-cropped, and single-labeled datasets that do not reflect the complexity and inter-observer disagreement of raw clinical images. They overlook the ambiguity of sperm head morphology under severe class imbalance, a key challenge for reliably supporting the clinical workflow. To bridge this gap, we introduce SODA, a disagreement-aware framework for sperm morphology classification directly from full microscopy images. Leveraging a high-fidelity clinical dataset curated by five embryologists, our pipeline integrates sperm localization with head alignment and Beta-Binomial modeling to capture annotator disagreement under severe class imbalance. Experimental results show strong performance with AUC of 0.913 and NLL of 0.716 for normality classification and vote distribution modeling, respectively. SODA prioritizes 80.3\\% of contested cases within the highest-disagreement tier. We further demonstrate its practical application through a clinical interface designed for disagreement-guided expert review.",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.24339",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24587": {
+  "id": "2612.24587",
+  "title": "World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation",
+  "authors": [
+   "Xilai Li",
+   "Lei Zhu"
+  ],
+  "summary": "Visual fusion seeks to recover a coherent physical scene from complementary sensors for dependable open-world perception. Existing methods fuse raw observations directly, causing dynamic degradations and multi-frame blackouts to entangle transient sensor faults with scene structure. Because physical scenes evolve under continuous causal dynamics while corruptions fluctuate locally, modeling the underlying world state offers a natural way to decouple reliability from scene representation. From this perspective, we present OmniSpec-World, a visual fusion world model that reframes registered image and video fusion as persistent causal scene estimation. A 2.54B-parameter 3D block-causal world model pairs Continuous Noise-Bridged Diffusion Forcing (CN-BDF) with six-block latent memory, mapping per-sensor reliability into adaptive noise phases to track scene dynamics across videos and stills while predicting missing modalities across blind outages without future frames. Guided by this world state, a modality-asymmetric zero-phase cascade passes clean streams through an exact bypass and restores degraded streams by clearing local interference before global scattering and illumination recovery, followed by signed band-bounded detail readout within source envelopes. Across clean stills, compound corruptions, full-length videos, sensor blackouts, and downstream perception, one unified checkpoint delivers strong fidelity, outage recovery, and semantic utility, while its frozen world encoder with lightweight readouts transfers across multi-focus, multi-exposure, and medical imaging.",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.24587",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24616": {
+  "id": "2612.24616",
+  "title": "Diffeomorphic Neural Maps with Rational Quadratic Spline Couplings",
+  "authors": [
+   "Lok Ming Lui",
+   "Zhehao Xu",
+   "Daoping Zhang"
+  ],
+  "summary": "Diffeomorphic maps are central to image registration, geometric modeling, and scientific computing. We develop diffeomorphic neural maps on the unit square by composing alternating monotone rational quadratic spline (RQS) couplings. Each layer predicts spline knots and positive slopes from the passive coordinate, and transforms the active coordinate through a rational quadratic spline. This construction guarantees global side-preserving bijectivity and analytical inversion. We prove that finite compositions approximate every orientation-preserving, side-preserving $C^2$ diffeomorphism of the square arbitrarily well in the $C^1$ norm, with a uniform depth bound over controlled classes. Our analysis covers passive-dependent moving knots and establishes $C^1$ approximation guarantees for neural coefficient predictors in both instance optimization and data-driven models. For a class of localized deformations of width $O(\\ell)$, moving knots reduce the single-layer bin count needed for a fixed first-order accuracy from $Θ(\\ell^{-1})$ for static input knots to $O(1)$. Building on this framework, we introduce hyperRQS, an image-conditioned registration model combining multiscale feature pyramids, modulated coordinate predictors, and successive registration updates. Experiments on synthetic approximation tasks and cardiac cine-MRI registration demonstrate the approximation accuracy of the proposed framework and state-of-the-art registration performance with analytically invertible maps.",
+  "published": "2026-12-15",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2612.24616",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24633": {
+  "id": "2612.24633",
+  "title": "SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation",
+  "authors": [
+   "Zhou Fang",
+   "Hai Huang",
+   "Hong Chen",
+   "Shan Yue",
+   "Zhenqi Tang"
+  ],
+  "summary": "Instance segmentation is a critical computer vision task for applications ranging from autonomous driving to medical imaging, but existing methods struggle to balance high-quality segmentation with real-time performance. While transformer-based approaches achieve state-of-the-art accuracy, they are computationally prohibitive for real-time applications, and lightweight alternatives often sacrifice precision on complex scenes. We propose SCProtoNet, a novel instance segmentation framework that achieves both high accuracy and real-time inference speed. Our key innovations are: (1) a Spatial and Channel Reconstruction Prototype Generation module that dynamically refines feature representations by integrating spatial and channel attention mechanisms, significantly improving boundary precision; and (2) a Simplified Bi-directional Feature Fusion module that adaptively balances semantic information with spatial details, enhancing multi-scale representation with minimal computational overhead. SCProtoNet leverages a Swin Transformer Tiny backbone with shifted window attention to efficiently capture hierarchical features without the quadratic complexity of standard transformers. Extensive experiments demonstrate that SCProtoNet achieves 32.3 Mask AP on COCO at 35.2 FPS, outperforming existing real-time methods by 2.5% in accuracy while maintaining higher inference speed. Further evaluations on Cityscapes, LVIS, and ADE20K confirm our method's strong generalization capabilities across diverse domains, establishing a new efficiency-accuracy paradigm for real-time instance segmentation.",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.24633",
+  "tags": [
+   "Segmentation"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24677": {
+  "id": "2612.24677",
+  "title": "IntervalSup-PB: Reliability-Aware Learning from Coarse Temporal Annotations for Online Colonoscopy Inspection Assessment",
+  "authors": [
+   "Chi Kit Ng",
+   "Xinxin Liu",
+   "Zhengcheng Wu",
+   "Hongwei Pan",
+   "Hongliang Ren"
+  ],
+  "summary": "Colonoscopy withdrawal time is an important quality indicator, yet elapsed time alone does not distinguish effective mucosal inspection from visual degradation and procedural interruptions. Estimating inspection opportunity from clinical videos presents three interconnected challenges: uncertain temporal supervision, heterogeneous visual and temporal evidence, and the accumulation of local prediction errors into procedure-level measurements. We propose IntervalSup-PB, a causal framework that addresses these challenges through reliability-aware interval learning, context-adaptive multi-expert prediction, and prototype-guided bounded decoding. Evaluation on 96 clinical colonoscopy procedures, with auxiliary supervision from 100 InfoColon procedures, showed consistent mean improvements in temporal segmentation, edit, and reason-ranking scores across four temporal architectures. On 24 patient-disjoint test procedures, IntervalSup-PB achieved a segmental F1@50 of 61.13% and a reason mean average precision of 62.3%. The full framework achieved a lower point estimate of inspection-valid-time mean absolute error than IntervalSup-GRU (10.34 versus 13.01 s). Under matched calibration protocols, fused predictions retained lower near-endpoint negative log likelihood in descriptive comparisons. With identical fused inputs, bounded decoding recovered 78 of 134 short events compared with 74 for the reference decoder, while limiting cumulative deviation from the reference trajectory to 1.8 s at every prefix. The incremental decoder benefits remained statistically uncertain. Software replay supported causal assessment at 5 Hz. These findings highlight the importance of annotation-aware learning and explicit cumulative-time constraints for temporal clinical measurement.",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.24677",
+  "tags": [
+   "Segmentation"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24762": {
+  "id": "2612.24762",
+  "title": "Benchmarking vision-language models for surgical action anticipation",
+  "authors": [
+   "Feng Chen",
+   "Konstantinos Vilouras",
+   "Justicia Kyeremeh",
+   "Yuyang Xue",
+   "Analía Cabello Cano",
+   "Madhav Agarwal",
+   "Junyu Yan",
+   "Steven McDonagh",
+   "Yonghang Jiang",
+   "Danial Kahani",
+   "Patricia Connolly",
+   "Asimina Kazakidi",
+   "Xichun Luo",
+   "Grant D. Stewart",
+   "Wenmiao Shu",
+   "Sotirios A. Tsaftaris"
+  ],
+  "summary": "Vision-language models (VLMs) are increasingly explored for intraoperative assistance, yet whether they can reliably anticipate the next surgical action remains unclear. We introduce STABench, to our knowledge the first benchmark asking VLMs to predict the complete set of concurrent actions in the next surgical segment from preceding video frames and workflow history. It comprises 7,120 examples from laparoscopic cholecystectomy and robot-assisted radical prostatectomy videos, constructed from two public datasets. Across 15 general-purpose and medical VLMs, none clearly outperforms simple rules that use only the workflow history, and many errors involve high-risk clinical actions. Our analysis shows that VLMs rely heavily on workflow history and that poor perception of ongoing actions is a key bottleneck. Task-specific fine-tuning yields the largest performance gains, whereas thinking and in-context learning help little. Reliable action anticipation will require VLMs that perceive surgical video accurately and know how each procedure unfolds.",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.24762",
+  "tags": [
+   "Segmentation",
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24852": {
+  "id": "2612.24852",
+  "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+  "authors": [
+   "Ivana Ragusa",
+   "Pasquale Vitale",
+   "Lorenzo Rettori",
+   "Laura Fiorini",
+   "Antonio Ferritto",
+   "Stefania D'Agostini",
+   "Manuele Bonaccorsi",
+   "Erika Rovini",
+   "Filippo Cavallo"
+  ],
+  "summary": "The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability, and data security. The proposed architecture integrates wearable sensors, telepresence robotics, and gesture recognition technologies within a modular, scalable, and privacy-preserving framework. The system leverages edge computing and event-driven communication to minimize latency, optimize bandwidth usage, and ensure efficient data exchange across heterogeneous medical devices. A series of virtual simulations replicating real-world healthcare scenarios were conducted to evaluate system performance, measuring key indicators such as latency, data retrieval efficiency, and scalability under stress conditions. Results demonstrate the platform's ability to support real-time monitoring with low latency and high reliability; however, performance degradation was observed under extreme workloads, indicating the need for further optimization. Future work will focus on enhancing scalability, integrating AI-driven predictive analytics, and deploying the platform in assisted living environments to validate its long-term usability and clinical impact. Keywords-FIWARE, Internet of Robotic Things (IoRT), remote monitoring, real-time systems, telemedicine, neurodegenerative diseases.",
+  "published": "2026-12-15",
+  "category": "cs.RO",
+  "url": "https://arxiv.org/abs/2612.24852",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24873": {
+  "id": "2612.24873",
+  "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+  "authors": [
+   "Chen Jin",
+   "Kexin Xu",
+   "Hossein A. Rahmani",
+   "Mozhgan Saeidi",
+   "Colleen McGregor",
+   "Chloe Hyun-Jung Lee",
+   "David Fawkner-Corbett",
+   "Chaeeun Lee",
+   "Meng Zhou",
+   "Liqun Zhao",
+   "Jamie Albert Park",
+   "Yishu Malhotra",
+   "Amrutha Saseendran",
+   "Emine Yilmaz",
+   "Dino Oglic",
+   "Tom Diethe",
+   "Chris Rands",
+   "Sergio Arredondo",
+   "Greet De Baets",
+   "Daniel Muthas",
+   "Daniel J. B. Marks",
+   "Daniel C. Alexander",
+   "Mihaela van der Schaar",
+   "Agne Antanaviciute",
+   "Ryutaro Tanno",
+   "Philip Teare"
+  ],
+  "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce a new class of self-improving AI agent, which we call DiME (Distilled Memory Evolution) agents. DiME agents come equipped with an external memory coupled with a fixed language model. The external memory continually evolves and is distilled through experience enabling the agents to improve given scientific experience without model retraining or correct-answer labels. On BioMysteryBench's open-ended bioinformatics problems on real data, a DiME agent built on Claude Opus 5.5 reaches 85.6%, above the best leaderboard entry, and one built on DeepSeek V4.1 Flash rises from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how a DiME agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. With readable, checkable memory, DiME agents could accumulate methodology in biomedical and other sciences where confirmation comes late.",
+  "published": "2026-12-15",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.24873",
+  "tags": [
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.24881": {
+  "id": "2612.24881",
+  "title": "Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications",
+  "authors": [
+   "Tonmoy Hossain",
+   "Alexandra Grace Roberts",
+   "Mark Olchanyi",
+   "Jack Kimberly",
+   "Jose Miguel Algarín-Guisado",
+   "Joseba Alonso",
+   "Alfonso Ríos",
+   "Pablo García Cristóbal",
+   "Joan Benlloch",
+   "Laia Porcar",
+   "James Gholam",
+   "Dinank Gupta",
+   "Sarah Altman",
+   "Andrew Webb",
+   "Ed X. Wu",
+   "Derek Jones",
+   "Neha Koonjoo",
+   "Annabel Sorby-Adams",
+   "Clarissa Z. Cooley",
+   "Matthew S. Rosen",
+   "W. Taylor Kimberly",
+   "Juan Eugenio Iglesias"
+  ],
+  "summary": "Low-field (LF) MRI could expand neuroimaging access through reduced costs and infrastructure requirements, including portable bedside systems. Learning-based analysis can help overcome limited resolution and signal-to-noise ratio, but supervised training often requires aligned high-field references. Geometric distortions compromise this alignment and confound morphometry. Machine learning has the potential to disentangle these effects but requires representative training data (distortion fields) beyond generic deformation augmentation. Here we introduce a fast, data-driven distortion simulator informed by phantom measurements across LF systems and sites. Empirical radial profiles of distortion based on bending energy define a spatially weighted Gaussian prior over B-spline coefficients, enabling on-the-fly GPU generation of dense fields in 0.86 $\\pm$ 0.08 ms without repeated factorization. Coupling this model with anatomy-conditioned synthesis generates distorted-undistorted training pairs with known correspondences across contrasts and resolutions. We evaluate the simulator for high- to low-field registration to obtain aligned references for supervised LF learning. Across two independent cohorts, distortion simulation reduces average symmetric surface distance (ASSD) along the external anatomical surface by 9-13% relative to training without it, while our registration model achieves 16-39% lower ASSD and 30-40$\\times$ lower bending energy than pretrained SynthMorph. Potential applications include longitudinal registration separating biological change from distortion, segmentation, quantitative morphometry, and cross-scanner generalization.",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.24881",
+  "tags": [
+   "Segmentation",
+   "Radiology (CT / MRI / X-ray)"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.25097": {
+  "id": "2612.25097",
+  "title": "Right Numbers but Wrong Decisions in Medical Foundation Models",
+  "authors": [
+   "Arnesh Gade"
+  ],
+  "summary": "Background: We tested whether a medical foundation model applies a stated rule to correctly extracted numbers when evidence changes, and what repairs its errors. Methods: From 195 meta-analytic topics we built 632 held-out decisions. Each prompt supplied absolute risk reductions and 95% intervals and a rule: intervention if the lower limit reaches the patient's required benefit, comparator if the upper limit is below it, otherwise insufficient. MedGemma 2 E4B (4-bit) answered in grammar-constrained JSON with greedy decoding under prespecified hypotheses. Balanced selective revision accuracy (BSRA) averages accuracy on decisions that should and should not change. Results: With true/false fields for the two checks preceding the decision, the model read numbers correctly in 99.5% of answers but decided correctly in 387 of 632 (BSRA 63.0). Applying the rule in code to its extracted numbers would yield 631 correct decisions (exploratory). Writing each condition with its numbers raised BSRA to 99.8 (gain 36.8 points; 95% interval 32.6 to 41.6 by evidence cluster); a reasoning field did not (64.9). All 52 errors that could go either way favoured intervention. The exact form of the error did not replicate. Part II, designed after these results and frozen before its run, found the same failure and repair at full precision and in Gemma 4 E4B, but not consistently across five other medical models (mean gain 6.3 BSRA points; confirmed in three by Holm's procedure; one worse). Conclusions: In this model family, answer-first true/false fields misapplied a simple rule to correctly read numbers. Where a rule can be specified, code should apply it, and evaluations should score reading and deciding separately. This is not a clinical evaluation.",
+  "published": "2026-12-11",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2612.25097",
+  "tags": [
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.25099": {
+  "id": "2612.25099",
+  "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+  "authors": [
+   "Xuan Zhong Feng",
+   "Keying Lyu",
+   "Anas H. Alzahrani"
+  ],
+  "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guided by population, intervention, comparator and outcomes (PICO) with a guideline generation pipeline that extracts structured trial evidence from the retrieved studies, derives GRADE-style outcome profiles, identifies minimally important difference (MID) and responder threshold context, constructs Evidence-to-Decision records, drafts recommendations, and performs quality review before rendering a guideline. The design separates deterministic clinical logic from language model tasks. Rules determine recommendation strength, outcome grouping, and traceability checks, whereas the language model supports extraction, narrative annotation, recommendation prose, and adversarial review. Across six tasks and eight model configurations, the benchmark reported mean check pass rates of 100% for evidence-to-recommendation consistency and 28.2% for MID use. A separate retrospective audit of 11 archived outputs found that all 16 numeric threshold records linked to decision records, but only five linked to a recommendation. No reference conclusion was available for comparing recommendation direction in those 11 outputs. These results demonstrate the feasibility of an auditable drafting workflow and identify checks that still require expert interpretation.",
+  "published": "2026-12-15",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.25099",
+  "tags": [
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-16"
+ },
+ "2612.25130": {
+  "id": "2612.25130",
+  "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
+  "authors": [
+   "Dalia Alzu'bi",
+   "A. Ben Hamza"
+  ],
+  "summary": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise and artifacts. These challenges are further exacerbated by heterogeneous backgrounds and irregular object boundaries. To address these issues, we propose a novel U-shaped Kolmogorov-Arnold Attention Network (KAAN) architecture that synergistically integrates convolutional feature extraction with attention-guided Kolmogorov-Arnold network (AttenKAN) blocks. Each AttenKAN block is comprised of a global-local attention mechanism that balances local precision with global awareness, and a DualKAN module that captures anisotropic spatial relationships along width and height dimensions, improving segmentation of elongated or irregular structures, in conjunction with a KAN layer that provides a universal function approximation using Bernstein polynomial basis functions, enhancing nonlinear expressiveness. Extensive quantitative and qualitative evaluations across five publicly available datasets encompassing diverse modalities demonstrate that KAAN consistently achieves state-of-the-art performance, outperforming recent baselines, while maintaining computational efficiency.",
+  "published": "2026-12-15",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.25130",
+  "tags": [
+   "Segmentation"
+  ],
+  "added": "2026-12-16"
  }
 }
