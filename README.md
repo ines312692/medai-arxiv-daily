@@ -2,19 +2,19 @@
 
 Automated daily digest of new arXiv papers on **AI for medicine**: medical image segmentation, radiology, digital pathology, clinical LLMs and fairness. Updated every day by GitHub Actions.
 
-![papers](https://img.shields.io/badge/papers_tracked-1523-blue) ![updated](https://img.shields.io/badge/updated-2026--12--26-green)
+![papers](https://img.shields.io/badge/papers_tracked-1523-blue) ![updated](https://img.shields.io/badge/updated-2026--12--27-green)
 
 ## Last 30 days by topic
 
 | Topic | Papers |
 |---|---|
-| Segmentation | 202 |
-| Radiology (CT / MRI / X-ray) | 365 |
-| Digital pathology | 80 |
-| Clinical LLMs & NLP | 297 |
-| Foundation & vision-language models | 284 |
-| Fairness, bias & robustness | 202 |
-| Other | 283 |
+| Segmentation | 197 |
+| Radiology (CT / MRI / X-ray) | 347 |
+| Digital pathology | 78 |
+| Clinical LLMs & NLP | 281 |
+| Foundation & vision-language models | 277 |
+| Fairness, bias & robustness | 195 |
+| Other | 274 |
 
 ## Latest papers (2026-12-25)
 
