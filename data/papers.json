@@ -32990,5 +32990,656 @@
    "Fairness, bias & robustness"
   ],
   "added": "2026-12-29"
+ },
+ "2612.45585": {
+  "id": "2612.45585",
+  "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+  "authors": [
+   "Letian Ai",
+   "Aravindan Kolandaivelu",
+   "Junichi Tokuda",
+   "Yue Chen"
+  ],
+  "summary": "Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks within a unified workflow. We develop four complementary tools for generating initial segmentations from free-text requests, removing disconnected artifacts, trimming unwanted regions, and recovering missing anatomy. The framework connects external LLM agents to 3D Slicer through an extensible interface, allowing users to combine these tools with existing imaging functions in reusable workflows. On Pediatric-CT-SEG, island removal followed by filling increased mean Dice from 76.18 to 78.59. Under simulated user input, refinement improved the mean Dice across all five evaluation datasets, with the largest relative gain of 15.43% on AortaSeg24. The framework was evaluated through four workflows involving cardiac modeling, lung tumor assessment, catheter navigation simulation, and liver resection planning. Distinct LLM agent frameworks executed the workflow, with all 80 runs satisfying predefined task-specific criteria. The four agentic tools supported task-specific segmentation and refinement across datasets, and different agent frameworks successfully completed representative biomedical imaging tasks. SlicerAgentKit bridges the gap between automated segmentation and downstream biomedical imaging applications, enabling LLM agents to orchestrate segmentation, refinement, and task-specific operations within a unified imaging environment. The source code is available at https://github.com/BM2Lab/SlicerAgentKit.",
+  "published": "2026-12-28",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.45585",
+  "tags": [
+   "Segmentation",
+   "Radiology (CT / MRI / X-ray)",
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45664": {
+  "id": "2612.45664",
+  "title": "For Whom the Skill Tolls: Disability and the Unaided Baseline in Artificial Intelligence Deskilling Research",
+  "authors": [
+   "Travis Gilly"
+  ],
+  "summary": "Experiments on artificial intelligence (AI) and skill loss often give people an AI system, take it away, and test what they can do alone. This paper asks for whom that unaided baseline does not ring true. An audit of 24 such studies, including all 15 in a recent comparison of AI and learning experiments (5,546 participants), finds that 17 recorded the gender of their participants, 18 recorded age, and one recorded disability. That study reported three disabled participants. The paper builds its argument on the audit. One unaided score cannot describe a person with a high ceiling and holes in the floor, the uneven profile common in neurodevelopmental disability, because the test finds the hole that the tool was adopted to cover. The findings have also been applied beyond the people who were studied. Results from studies that never mention disabled people are cited as cautions about students with learning disabilities, and their vocabulary has reached school systems that are restricting AI, much as the 2016 federal opioid guideline was applied to patients it was never written for. Schools have their own precedent: for generations, deaf children were kept from signing so that they would learn to speak. The harm is real, and disabled people have the most to gain from AI and the most to lose. A federal appeals court saw both in one dyslexic student: accommodations helped him learn mathematics, while in reading his software did the work for him, and he graduated unable to read. The paper therefore proposes a line between harm and access that never asks who is disabled. It asks whether anyone needs this person to do the task without the tool and, where the person is trying to learn it, whether the frustration the tool removed was productive or destructive.",
+  "published": "2026-12-28",
+  "category": "cs.CY",
+  "url": "https://arxiv.org/abs/2612.45664",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45707": {
+  "id": "2612.45707",
+  "title": "MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging",
+  "authors": [
+   "Jieyun Bai",
+   "Jiake Li",
+   "Qinyuan Zeng",
+   "Bo Deng",
+   "Rodrigo Medellín-Robles",
+   "Chingyi Ho",
+   "Mohamed Hammad",
+   "Yashu Liu",
+   "Han Wu",
+   "Dinggang Shen",
+   "Jie Xu",
+   "Bowen Guo",
+   "Yi Guo",
+   "Yuanyuan Wang",
+   "Zeju Li",
+   "Matej Gazda",
+   "David Paik",
+   "Zhuohang Li",
+   "Hongshun Ling",
+   "Harshit Agrawal",
+   "Yue Qi",
+   "Xin Yang",
+   "Asuka Shin",
+   "Kazuyuki Inoue",
+   "Sida Chen",
+   "Bo Du",
+   "Hui Xu",
+   "Yue Zhao",
+   "Eirik Fagerbakke",
+   "Arian Ranjbar",
+   "Junxiao Chen",
+   "Sanket Kachole",
+   "Spyridon Bakas",
+   "Zi Yang",
+   "Yu Fu",
+   "Sidratul Montaha",
+   "Nilanjan Ray",
+   "Xinyu Yang",
+   "Shunsuke Kikuchi",
+   "Han Xu",
+   "Roland Eils",
+   "Xihe Qiu",
+   "Yingfa Li",
+   "Yu Gu",
+   "Julia Mellert",
+   "Anja Hennemuth",
+   "Jiansong Zhang",
+   "Linlin Shen",
+   "Durgesh Kumar Singh",
+   "Anne Schistad Solberg",
+   "Donglin Yang",
+   "Wei Hu",
+   "Hang Yang",
+   "Daoming Lyu",
+   "Meijing Li",
+   "Runnan He",
+   "Xiuyun Liu",
+   "Abdul Qayyum",
+   "Steven A. Niederer",
+   "Sihan Chen",
+   "Jianning Chi",
+   "Taiping Qu",
+   "Hongkai Zhang",
+   "Xiaowei Xu",
+   "Fangyijie Wang",
+   "Kathleen Curran",
+   "Hua Lu",
+   "Shengjie Liao",
+   "Yufei Zhan",
+   "Yu Zhang",
+   "Mohammad Yaqub",
+   "Karim Lekadir",
+   "Henggui Zhang",
+   "Guang Yang",
+   "Jichao Zhao",
+   "Xiaoshen Zhang",
+   "Shuo Li"
+  ],
+  "summary": "Accurate mitral valve (MV) segmentation is essential for quantitative anatomical assessment, patient-specific intervention planning, and intraoperative guidance. However, existing benchmarks predominantly focus on individual imaging modalities. We introduce the Mitral Valve Anatomy Analysis (MVAA) benchmark, a multimodal challenge covering cardiac computed tomography (CT), three-dimensional transesophageal echocardiography (3D TEE), and intraoperative surgical videos. The benchmark comprises 1,167 CT volumes (127 labelled), 175 labelled 3D TEE volumes, and 1,690 surgical video frames from 102 patients (311 labelled). A total of 171 participants from 56 teams registered for the challenge, with 35 teams completing the final evaluation. We systematically analyse the ten highest-ranked solutions through quantitative and qualitative evaluation, methodological comparison, and ranking sensitivity analysis. nnU-Net-based frameworks predominated in volumetric segmentation, whereas pretrained visual encoders, particularly DINO- and SAM-based models, were frequently adopted for surgical video analysis. Unlabelled data were extensively exploited in CT and surgical video tasks through self-supervised and semi-supervised learning strategies. The highest mean Dice similarity coefficients (DSCs) reached 0.8536, 0.9464, and 0.8546 for CT, 3D TEE, and surgical video, respectively. The overall winning team ranked first in 82.84% of 5,151 metric-weighting configurations, indicating substantial ranking stability under alternative evaluation schemes. MVAA provides a reproducible benchmark and systematic methodological insights into modality-specific segmentation strategies and annotation-efficient learning.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.45707",
+  "tags": [
+   "Segmentation",
+   "Radiology (CT / MRI / X-ray)",
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45735": {
+  "id": "2612.45735",
+  "title": "Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis",
+  "authors": [
+   "Kumar Abhishek"
+  ],
+  "summary": "Deep learning for dermatological image analysis now rivals expert accuracy on standard benchmarks. That progress, however, rests on simplifying assumptions that ease benchmarking but diverge from the conditions of clinical practice. My doctoral research revisits one at each stage of the skin-lesion pipeline: that the standard training recipe suits scarce, imbalanced, and imperfectly labeled data; that a lesion has a single correct segmentation; and that the diagnosis is the only output worth predicting. On training, I introduce a Matthews correlation coefficient segmentation loss for severe class imbalance; $ζ$-mixup, a manifold-preserving generalization of mixup; and a quality-guided semi-supervised framework that grounds pseudolabel reliability in predicted segmentation quality rather than model confidence. On annotation, I discover plausible, diverse segmentation \"styles\" without annotator correspondence, and show that inter-annotator agreement is associated with malignancy, is predictable from the image alone, and, used as a \"soft\" clinical feature, improves diagnostic accuracy. On the target, I predict clinical management directly rather than inferring it from diagnosis, and recover lesion elevation, a property clinicians assess by palpation, from 2D images. Alongside these methods I release corrected benchmarks and the largest public multi-annotator skin lesion segmentation dataset. Together, this work treats data quality, annotator disagreement, and the choice of prediction target as design decisions rather than defaults, and provides the public resources needed to study them.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.45735",
+  "tags": [
+   "Segmentation"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45742": {
+  "id": "2612.45742",
+  "title": "X-Foam: Multi-Energy Computed Tomography with Voronoi Cells",
+  "authors": [
+   "Janith Senanayaka",
+   "Garner Thompson",
+   "Alex Hanson",
+   "Matthias Zwicker",
+   "Christopher Metzler"
+  ],
+  "summary": "X-ray computed tomography (CT) plays a central role in scientific imaging, medical diagnostics, and nondestructive evaluation, motivating decades of research into faster, lower-dose, more sparsely sampled, and more accurate reconstruction methods with enhanced material discrimination and characterization capabilities. Recent advances in inverse differentiable rendering (IDR) have allowed researchers to move beyond inefficient voxel-based scene representations and enabled more efficient and higher fidelity volumetric reconstructions. However, existing IDR methods either do not provide explicit reconstructions of the scene volume or rely upon overlapping, non-physical representations. In this work we introduce X-Foam, an energy-resolved CT reconstruction framework that represents a volume as an adaptive 3D Voronoi cell partition with energy-dependent attenuation profiles in each cell. Representing the volume with explicit, non-overlapping cells provides a number of distinct advantages. Compared with voxel-based representations, the adaptive partition substantially reduces storage requirements---from approximately 500 MB to 10 MB in selected experiments---and supports efficient graph-based regularization for robust reconstruction from sparse, noisy measurements. Compared with implicit neural fields and overlapping Gaussian representations, the explicit partition provides a direct association between spatial regions and their attenuation spectra, facilitating improved material decomposition and identification. We demonstrate these advantages using simulated spectral CT and experimental photon-counting CT data. On experimental data with added Poisson noise, graph-regularized X-Foam recovers internal structure from as few as 10 viewing angles at each of four axial scan positions and outperforms the evaluated baselines under the most severe noise conditions.",
+  "published": "2026-12-29",
+  "category": "eess.IV",
+  "url": "https://arxiv.org/abs/2612.45742",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45750": {
+  "id": "2612.45750",
+  "title": "Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models",
+  "authors": [
+   "Zhiyuan Ma"
+  ],
+  "summary": "A closed-form weight edit can change a model's decisions. Does it also improve the outcome? We compute edits from activations by projection or constrained regression. On Qwen3.8-27B, two policies shared one output direction per layer. Together they raised the decline rate on fresh medication-dosing requests from 2.3% to 83.7% and lowered it on a previously used benign set from 68.3% to 5.5%. We measured adherence without grading the new answers. In our main comparison, we derived 12 edits directly from seven quantized Qwen and DeepSeek checkpoints. All 12 more than halved the decline rate among judgeable responses to harmful JailbreakBench prompts. MMLU accuracy fell by 0.8 to 5.9 percentage points. Two edits changed overall tool-use accuracy by less than one point but lowered accuracy by 6.8 to 11.3 points when no tool applied. On 217 coding problems, neither of two edits clearly outperformed its random-direction control. Agents edited to explore changed 1.54 times as many lines as agents edited for local revisions, with no clear gain in final program scores.",
+  "published": "2026-12-29",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2612.45750",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45780": {
+  "id": "2612.45780",
+  "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+  "authors": [
+   "Wenbo Zhang",
+   "Qingxu Xian"
+  ],
+  "summary": "Cold-start protein--protein interaction (PPI) prediction supports functional characterization of newly discovered proteins and the investigation of host--pathogen mechanisms. The central difficulty is to model similarities between unseen and known proteins, yet existing methods capture these cross-protein relationships only implicitly and therefore fail to fully exploit potentially transferable association information when PPI records are sparse or absent. To address this issue, we develop a Similarity-Aware Association Learning Framework (SALF) with two complementary designs: (1) a graph neural network encoder learns complementary protein representations by adaptively aggregating multimodal knowledge graphs; (2) a similarity-guided association retrieval module identifies related training proteins from their shared biomedical neighbors and conditionally incorporates the available interaction evidence into the neural prediction. These designs explicitly model similarities between unseen and known proteins and exploit latent association information beyond sparse or unavailable PPI neighborhoods. Experiments on two human PPI datasets show that SALF consistently achieves superior overall performance over six representative baselines across both cold-start tasks.",
+  "published": "2026-12-29",
+  "category": "q-bio.QM",
+  "url": "https://arxiv.org/abs/2612.45780",
+  "tags": [
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45895": {
+  "id": "2612.45895",
+  "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+  "authors": [
+   "Xiangyu Wen",
+   "Xuchen Li",
+   "Ronald Hagan",
+   "Ning Wang",
+   "Kaixiong Zhou"
+  ],
+  "summary": "Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language model (LLM) agent coordinates four local explanation tools: detector attribution, statistical analysis, temporal analysis, and policy pattern mapping. Global concept rules summarize recurring detector behavior, while cross-view analysis checks whether complementary evidence supports a finding or suggests a legitimate explanation. Through natural-language conversations, domain experts can inspect supporting records and visualizations, test alternative explanations, and refine the investigation across multiple rounds. ClaimPilot assembles the findings into evidence-linked reports that help experts interpret anomalies and select claims for further review.",
+  "published": "2026-12-29",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.45895",
+  "tags": [
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45907": {
+  "id": "2612.45907",
+  "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+  "authors": [
+   "Chulong Zhang",
+   "Chenghao Qiu",
+   "Feiyang Du",
+   "Zhenyu Yang"
+  ],
+  "summary": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class labels to revise both feature extraction code and statistical classifiers. The resulting programs run without an LLM or a neural feature extractor. We compared open-ended and hypothesis-driven searches, with separate sessions at limits of 5, 12 and 50 rounds of development feedback. We locked 190 prediction sets across seven source and three external cohorts before scoring. On two new internal holdouts, the 50-round open-ended programs achieved areas under the receiver operating characteristic curve (AUROCs) of 0.882 for melanoma on dermoscopy and 0.770 for SARS-CoV-2 PCR positivity on chest CT. The highest test AUROCs among networks trained from scratch were 0.874 and 0.763, respectively. The best average precision (AP) among these networks exceeded that of the corresponding program on both tasks. The five-round open-ended programs exceeded the development-selected fixed-feature classifiers on both AUROC and AP in all seven source cohorts. On external chest CT, the five-round open-ended and hypothesis-driven programs achieved AUROCs of 0.783 and 0.792, whereas transfer was weak for cardiac MRI. MedRule shows that LLMs can design competitive classical predictors while giving researchers explicit procedures for comparing color, spatial structure and motion.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.45907",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)",
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45919": {
+  "id": "2612.45919",
+  "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+  "authors": [
+   "Rushitha Santhoshi Mamidala",
+   "Adrian Kohut",
+   "John Michael Templeton",
+   "Ankur Mali"
+  ],
+  "summary": "The 2023 revision of the FIGO staging system for endometrial cancer integrates molecular classification with anatomical and histopathological criteria. Because revised stages cannot be derived from earlier stages by a fixed mapping, existing cohorts must be restaged case by case, and automated restaging is clinically useful only if accurate, adaptable to guideline revisions, and verifiable by clinicians. We present EndoRetoMaton(ERM), to our knowledge the first neuro-symbolic approach to endometrial cancer staging, within a pipeline that assigns FIGO 2023 stages to unstructured pathology reports. A vLM transcribes scanned reports and a locally deployed LLM extracts the staging-relevant findings and classifies the extent of disease, which determines the guideline prompt and the knowledge base(KB). ERM assigns stage by coupling the LLM with a retrieval automaton constructed over a KB of FIGO 2023 staging cases and interpolates the retrieved next-token distribution with that of the LLM at every decoding step. Staging knowledge is held outside the model parameters, where it can be revised without retraining and each token traced to its supporting KB entries. We show analytically that interpolation is a bounded and selective correction of the LLM: with interpolation weight λ, retrieval can change a decoding decision only if the margin of the LLM is below λ/(1 - λ), and when the retrieved entries encode valid stages, it does not increase the probability of a label outside the guideline. On 95 held-out TCGA reports annotated by gynecologic oncologists, the full system attains a substage accuracy of 92.63%, versus 56.84% without guidelines and 90.53% with guidelines but no retrieval. Error analysis traces residual errors to hierarchical staging criteria, weak stage boundaries, missing findings in legacy reports, and reference-label variability.",
+  "published": "2026-12-29",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.45919",
+  "tags": [
+   "Digital pathology",
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.45971": {
+  "id": "2612.45971",
+  "title": "God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels",
+  "authors": [
+   "Dae Hyeon Choe",
+   "Eunji Lim",
+   "Woojin Lee",
+   "Taejoon Park"
+  ],
+  "summary": "Hand detection and tracking in egocentric video are crucial for medical applications such as surgery and emergency care. However, challenges such as noisy labels, occlusions, and rapid hand movements can hinder model performance. This study proposes God-Hand, an efficient hand-tracking framework using a glove classifier, real-time object detection, and multi-object tracking. A uniform video downsampling method reduces computation, while a Box Trimmer handles noisy annotations. Our method ranked first in the hand-tracking task of the MICCAI Trauma THOMPSON Challenge 2025 (MOTA 0.5088 on the hidden test set) and consistently improves detection accuracy and tracking stability. For instance, applying the Box Trimmer increased mAP@50 by 4.3%, and glove use improved tracking performance, with MOTA rising from 0.715 to 0.869. Our approach provides an effective solution for hand tracking in medical settings. The code is available at https://github.com/dablro12/GodHand.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.45971",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46051": {
+  "id": "2612.46051",
+  "title": "vNeuro: Foundation for EEG Vision Models",
+  "authors": [
+   "Zihang Wang",
+   "Kaixin Deng",
+   "Jathurshan Pradeepkumar",
+   "Haohui Jia",
+   "Youhua Shi",
+   "Peng Chen",
+   "Takashi Matsubara",
+   "Mohamed Wahib",
+   "Yasuko Matsubara",
+   "Yasushi Sakurai",
+   "Xu Cao",
+   "Zheng Chen"
+  ],
+  "summary": "EEG foundation models are typically pretrained from scratch on large corpora of neural recordings. Yet experienced clinical neurophysiologists interpret EEG largely by visual inspection, recognizing spikes, rhythmic bursts, and time-frequency patterns by eye. This raises the question of whether representations learned from natural visual data can be reused for EEG. We introduce vNeuro, a framework that adapts a frozen, video-pretrained V-JEPA 2.1 encoder to EEG through a lightweight trainable interface. vNeuro converts multichannel time-frequency representations into visual tokens that preserve electrode geometry, and trains this interface on unlabeled EEG through latent forecasting with distribution regularization, while the visual backbone remains fixed. During downstream training, only the adapter and classification head are optimized. With a ViT-B backbone, vNeuro achieves balanced accuracies of 81.40% on TUAB abnormality detection and 68.35% on TUEV event classification (68.73% with ViT-G), competitive with EEG foundation models pretrained on tens of thousands of hours of EEG. Ablation and representation analyses show that both the EEG-to-visual token mapping and the regularized self-supervised adaptation contribute to performance. These results suggest that pretrained visual encoders can serve as effective EEG backbones without pretraining a large EEG-specific model.",
+  "published": "2026-12-29",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.46051",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46131": {
+  "id": "2612.46131",
+  "title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
+  "authors": [
+   "Thanadon Piboonthummasak"
+  ],
+  "summary": "Medical foundation models such as MedSAM are often adapted to retinal vessels, but it is unclear when they beat a small convolutional network. We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each. We tested them without adaptation on DRIVE, STARE, CHASE_DB1 and HRF. The two main comparisons and all settings were fixed before HRF was opened. On HRF (45 images), LoRA MedSAM had a higher clDice than the U-Net that received the image and a vesselness map (difference 0.039, 95% CI 0.035 to 0.042). Frozen MedSAM was slightly higher in clDice than this U-Net (0.005, 0.003 to 0.008), but lower in Dice. We then found that resizing had broken the HRF labels. Scoring against the full-size labels gave the same conclusions. An image-only U-Net was stronger than the U-Net with the map. It came within 0.003 clDice of LoRA MedSAM on average over the other three external datasets, but was 0.030 lower on HRF, and it was about 35 times faster. We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used. The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.46131",
+  "tags": [
+   "Segmentation",
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46145": {
+  "id": "2612.46145",
+  "title": "MIGS: Moving-Image-Guided Synthesis for Robust Multi-Sequence MRI Alignment under Acquisition Mismatch and Image Corruptions",
+  "authors": [
+   "Daniel Kim",
+   "Yoonseok Choi",
+   "Dong-Hyun Kim",
+   "Kanghyun Ryu"
+  ],
+  "summary": "Multi-sequence MRI offers complementary tissue contrasts, but images acquired with different pulse sequences often remain misaligned because of differences in acquisition protocols, patient motion, and imaging artifacts. Through-plane resolution mismatch between isotropic 3D and anisotropic 2D multi-slice acquisitions, together with moving-image degradation, destabilizes dense correspondence estimation and limits conventional deformable registration. We propose MIGS, a Moving-Image-Guided Synthesis framework that corrects residual misalignment through image synthesis rather than dense deformable registration. After initial rigid registration, MIGS uses the fixed image as an anatomical reference and applies Slice-Window Attention (SWA) to aggregate relevant contrast from a 2.5D moving-image stack. The resulting coarse Contrast Guidance Map (CGM) spatially modulates the multi-scale features of the synthesis network. Self-supervised training combines a structural consistency loss with a contextual appearance-preservation loss and requires no pixel-aligned targets. On controlled and real-world benchmarks, MIGS surpasses state-of-the-art registration methods, including Anatomix and ConvexAdam, across multiple alignment metrics while better preserving moving-image sharpness, generalizes to unseen degradations, and provides aligned training targets that improve downstream supervised synthesis.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.46145",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46172": {
+  "id": "2612.46172",
+  "title": "Macular Thickness and Centre-Involving Diabetic Macular Edema from Infrared Fundus Images: A Controlled Benchmark of OCT-Supervised Methods on Public Data",
+  "authors": [
+   "Sohaib Sulman",
+   "Akhtar Jamil",
+   "Muhammad Atif Saeed",
+   "Alaa Ali Hameed",
+   "Roland Aydin"
+  ],
+  "summary": "Background: Diabetic macular edema (DME) is defined by retinal thickening on optical coherence tomography (OCT). Spectralis devices record a near-infrared (IR) fundus image with every OCT scan, which allows measuring how much thickness information the IR image carries. Methods: A controlled benchmark was built on public OLIVES data (87 patients, 3,038 eye-visits, 759 with clinical central subfield thickness, CST). Thickness maps extracted automatically from the paired OCT volumes, refined to second-grader boundary accuracy, served as training targets, and three published methods were trained under the same protocol on the same patient-level folds. Because the two source trials differ strongly in prevalence, the comparison is based on within-trial results. All models were also scored once on an unseen external cohort (FairVision, 2,775 paired scanning-laser and OCT images). Results: An average of fifteen U-Net networks reached a trial-stratified AUROC of 0.891 for centre-involving DME (pooled 0.938), a CST correlation of 0.767 and an error of 29.4 um. A constant median prediction gave 33.7 um and was better than every model within the low-prevalence trial; the limits of agreement were +/-88 um. A fifteen-seed average of the strongest baseline was equally accurate, and training without biomarker labels did not reduce accuracy. On the external cohort, the predicted and OCT-derived central thickness correlated only weakly (r = 0.121; AUROC 0.660 for the thickest decile). Uncertainty-based referral showed no benefit over predicted thickness. Conclusions: IR images carry useful but limited thickness information that did not transfer to another site and protocol; among the tested U-Net variants, model averaging determined accuracy. The corrected index, folds, code and dated protocol are released at https://github.com/Sohaibsul/fundusthick.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.46172",
+  "tags": [
+   "Segmentation",
+   "Fairness, bias & robustness"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46307": {
+  "id": "2612.46307",
+  "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+  "authors": [
+   "Siddhant Ujjain",
+   "Vaibhav Kagathara",
+   "Pooja Singh",
+   "Tapan Gandhi",
+   "Sandeep Kumar"
+  ],
+  "summary": "EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines encode functional connectivity as scalar edge weights and blur interaction structure during message passing, while models may also exploit subject-specific cues. We propose ST-BiT, a Spatio-Temporal Bipartite Transformer that represents electrodes as node tokens and functional interactions as explicit, learnable edge tokens. Edge tokens preserve pairwise coupling patterns and are updated only from their endpoint electrodes via incidence-masked cross-attention, while electrode tokens aggregate information only from incident edges. Window-wise sparse graphs are constructed from time-sample correlations of band-limited signals to sparsify and initialize edge tokens. ST-BiT combines this interaction-preserving backbone with temporal self-attention, lightweight band attention, and domain-adversarial alignment to reduce subject bias. On OpenNeuro ds006036 (eyes-open with photic stimulation), using leakage-free subject-wise stratified 5-fold cross-validation with nested model selection, ST-BiT achieves 93.0% accuracy for CN vs. (AD+FTD) and 76.1% for CN/AD/FTD, outperforming classical ML and GNN baselines under identical folds. To assess robustness across recording states and align with prior work on this cohort, we also evaluate on the ds004504 (eyes-closed) dataset.",
+  "published": "2026-12-29",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.46307",
+  "tags": [
+   "Fairness, bias & robustness"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46327": {
+  "id": "2612.46327",
+  "title": "Cross-Patient Concept Views for Surgical Vision Encode",
+  "authors": [
+   "Jiajun Cheng",
+   "Shan Lin"
+  ],
+  "summary": "Surgical vision encoders are commonly pretrained with self-supervision or with the narration of surgical lectures, and they are judged on benchmarks with labels from many patients. There, it is enough that the features contain the needed information; with labels from a few patients, the information also has to be easy to read out. We analyse which information dominates the features of 11 encoders with the concept preference W: whether a clip lies nearer to the same surgical concept in another patient or to a different concept in the same patient. On four benchmarks, the patient wins in 39 of the 44 encoder-benchmark pairs, and the standard probe does not show it. We propose cross-patient concept views (CPV), which fine-tune a pretrained encoder with a JEPA objective on pairs of clips that share a concept, selected by the narration of surgical videos, but come from different videos and uploaders; the encoder never sees text. From each of the three surgical self-supervised encoders among the 11, CPV raises W on all four benchmarks and improves 8, 11 and 10 of the 11 official metrics; with labels from only one to eight patients, it is above its starting encoder in 67 of 72 cases (three encoders x six metrics x four label budgets). Aligning the same clips with their captions helps in fewer cases (56) and loses part of what the captions leave out: on the two metrics whose labels the narration almost never names, CPV is above alignment in 10, 9 and 10 of the 10 comparisons per encoder (two metrics x five label budgets).",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.46327",
+  "tags": [
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46573": {
+  "id": "2612.46573",
+  "title": "DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions",
+  "authors": [
+   "Ryan Kim",
+   "Euijong Jung",
+   "Sang Lee"
+  ],
+  "summary": "Drug development objectives define which scientific questions must be answered and what evidence can support the next research action. We introduce DrugArc, an oncology-led benchmark of 191 research tasks spanning seven areas of therapeutic discovery and development. Tasks require evidence acquisition, quantitative analysis, biological or clinical interpretation, and, where appropriate, a justified next research action. Task-specific rubrics distinguish graded scientific performance, Criterion Success Rate (CSR), and Task Success Rate (TSR), the proportion of runs meeting all required scientific criteria. Across 95 matched tasks evaluated by nine models, mean normalized scientific task scores ranged from 29.3 to 81.4 out of 100. In a repeated evaluation of 24 tasks with eight models (384 assignments with numeric grades after recovery), CSR was 53.5% and TSR was 18.5% (71/384). Of 44 runs scoring at least 75/100, 13 failed a required criterion. A complementary nine-model comparison evaluates CSR and TSR on 21 matched tasks. In an illustrative biomarker task, comparing treatment effects across CD73 expression strata supported retaining the marker for prospective evaluation rather than restricting enrollment on the basis of an exploratory subgroup signal. Case audits and judgment dependency maps distinguish scientific progress from unresolved evidentiary requirements. DrugArc provides an integrated framework for evaluating rigorous scientific investigation and the judgment needed to advance therapeutic discovery and development.",
+  "published": "2026-12-29",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.46573",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46587": {
+  "id": "2612.46587",
+  "title": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+  "authors": [
+   "Xuhui Zheng"
+  ],
+  "summary": "Before a medical visit, a patient asks an AI assistant, \"What could this be, and can it wait?\" Both answers may hinge on a symptom the patient mentions only if asked. Scoring advice alone cannot distinguish better questioning from better use of the same facts. It gives little guidance on which questions to reward. Our benchmark on PreVisit-Core and MIMIC-IV limits simulated patients to what they could report before examination. To compare histories, two fixed reader models diagnose each case at matched turns without the original advice. We score each question, topic coverage and advice separately. Pooling them in standard GRPO can penalize a useful question as heavily as poor advice. Turn-weighted GRPO scales the shared advantage using each turn's score. After training, our compact models outperform proprietary baselines on both datasets in diagnostic direction and a combined assessment and referral score. Under our primary judge, adding turn weights to standard GRPO barely changes the interviewer's agreement with discharge diagnoses. Yet the resulting histories improve both readers' agreement by 5.49 to 12.45 points out of 100. A model that learns to ask well can improve a diagnosis it never makes. We release both test sets, the simulator, scoring tools, model weights, and training and inference code and configurations via GitHub.",
+  "published": "2026-12-29",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2612.46587",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46607": {
+  "id": "2612.46607",
+  "title": "TACTdiff: Type-Aware Conditional Temporal Diffusion for Synthetic Clinical Data",
+  "authors": [
+   "Nazia Nafis",
+   "Raffaele Marchesi",
+   "Alvaro Martinez-Perez",
+   "Maria-Cruz Villa-Uriol",
+   "Venet Osmani"
+  ],
+  "summary": "We introduce TACTdiff, a latent diffusion model that decodes each variable type through a dedicated output head, preserves temporal coherence, and uses group conditioning to generate either full synthetic populations or specific demographic groups. We benchmarked it against five baselines on three clinical cohorts (Sepsis, Hypotension, eICU) and two non-clinical datasets, evaluating fidelity, privacy, downstream utility, fairness and bias mitigation. TACTdiff achieved the lowest Wasserstein distance across all five datasets, with membership-inference attacks at chance. In the Sepsis cohort, a classifier trained solely on TACTdiff's synthetic data predicted mortality nearly as accurately as one trained on real data (AUROC 0.742 vs 0.748). In the Hypotension cohort, where the minority group was disadvantaged, augmenting real training data with TACTdiff's synthetic minority patients increased minority-group AUROC from 0.738 to 0.782 without degrading majority-group performance. In eICU, TACTdiff reproduced the rare mortality rate (1.9% vs 1.8% real), whereas three generative baselines produced less than half of it. Explicitly modelling mixed variable types alongside their temporal trajectories enhances the utility of synthetic clinical data for downstream predictive modelling. Furthermore, reliable conditional generation of targeted subgroups provides a practical foundation for bias mitigation.",
+  "published": "2026-12-29",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2612.46607",
+  "tags": [
+   "Fairness, bias & robustness"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46702": {
+  "id": "2612.46702",
+  "title": "Region-Weighted Full-Volume 3D Regression for Medical Image Translation Across Contrast, Modality, and Sequence",
+  "authors": [
+   "Shao-Yang Hung",
+   "Chia Hsuan Chang",
+   "Zolnamar Dorjsembe",
+   "Furen Xiao"
+  ],
+  "summary": "Despite recent advances in medical image translation, achieving consistent performance across different imaging tasks and anatomical regions remains a major challenge. While diffusion models have become a leading approach to medical image synthesis, we investigate whether a single, simpler framework can achieve better synthesis accuracy and downstream segmentation performance across diverse medical image translation tasks without task-specific modifications. We propose a region-weighted 3D framework for medical image translation, designed to accommodate diverse translation tasks, including contrast, modality, and sequence translation. Experiments on seven test sets from four datasets covering five anatomical regions demonstrate consistent improvements over three diffusion- and flow-based baselines. Our method achieves a PSNR of 27.2 versus 25.1 dB for contrast synthesis and reduces CT synthesis MAE from 97 to 77 HU for the brain, from 106 to 74 HU for the pelvis, and from 159-195 to 126-147 HU for the head and neck, thorax, and abdomen. Beyond image synthesis accuracy, our method also improves downstream segmentation performance. White matter hyperintensity segmentation using synthetic FLAIR achieves a Dice score of 0.51 versus 0.36 (real FLAIR: 0.79) on 110 test cases. Brain tumour segmentation trained solely on synthetic images achieves a Dice score of 0.54 versus 0.38 (real T1CE: 0.65). These findings demonstrate that a single, simpler framework outperformed the three diffusion and flow baselines we evaluated across diverse medical image translation tasks while better preserving information relevant to downstream segmentation, reducing the need for complex and task-specific model designs. Code is available at https://github.com/NTUmdi-IMDL/W4.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.46702",
+  "tags": [
+   "Segmentation",
+   "Radiology (CT / MRI / X-ray)"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46770": {
+  "id": "2612.46770",
+  "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+  "authors": [
+   "Sangzin Ahn"
+  ],
+  "summary": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and patient Brief Illness Perception Questionnaire scores (47 conditions). For stigma and patient perceptions, LLM choices under clinician, public, and patient prompts were mapped into similarity spaces. Follow-up analyses added single-dimension prompts and direct ratings. Against 50% chance, LLM agreement was 73.4% to 76.8% for clinical relatedness, 60.9% to 73.0% for stigma (public prompt), and 52.6% to 57.0% for patient perceptions (patient prompt). Encoders showed a similar gradient (down to 52.5% to 55.8%), and every patient-perception 95% confidence interval included 50%. Public prompts raised stigma alignment over clinician prompts in half the LLMs ($R^2$ 0.608 to 0.683) and separated remitted from active states in most ($p < 0.05$). No patient prompt predicted personal or treatment control (single-dimension agreement 49.7% to 50.8%). Direct ratings tracked expected duration ($ρ$ 0.723 to 0.756) and symptom identity (0.605 to 0.671), whereas personal and treatment control correlations adjusted for consequences, symptoms, and duration were non-significant (0.098 to 0.219). Public prompts can steer LLMs toward societal stigma, whereas patient prompts do not capture how much control patients report. Patient role prompts should not replace patient-reported data.",
+  "published": "2026-12-29",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2612.46770",
+  "tags": [
+   "Digital pathology",
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46860": {
+  "id": "2612.46860",
+  "title": "How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models",
+  "authors": [
+   "Boshra Khajehpiri",
+   "Fiona C. Baker",
+   "Massimiliano de Zambotti",
+   "Eric Granger",
+   "Mohamad Forouzanfar"
+  ],
+  "summary": "Overnight polysomnography (PSG) captures physiological dynamics from micro-events of seconds to sleep architecture spanning hours, yet how much temporal context deep-learning predictions require, and how this varies across different tasks, remains unclear, with consequences for performance and computational cost. We study this systematically across seven clinical and demographic tasks in ~16,000 subjects from four National Sleep Research Resource cohorts, using a pretrained SleepFM encoder with three sequence heads (bidirectional LSTM, Transformer, mean pooling) at six context lengths (30 s to 240 min). Our results distinguish context-sensitive tasks, which demand longer temporal context, from those whose performance can be recovered using short contexts and inference-time aggregation, without extended modeling. Performance follows power-law scaling, letting expensive long-context accuracy be predicted from inexpensive short-context models with high fidelity, and clarifying when longer context justifies its cost.",
+  "published": "2026-12-29",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2612.46860",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46883": {
+  "id": "2612.46883",
+  "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
+  "authors": [
+   "Diyari Mohammed Salih"
+  ],
+  "summary": "Monitoring models are trained on some patients or machines and deployed on others. A detector should generalize to unseen subjects while still flagging classes that were absent from training. This paper evaluates whether representations from time-series foundation models support both requirements. A paired 2x2 protocol crosses subject shift (an unseen patient, person or machine) with class shift (an unknown class) for the same trained classifier, on six public datasets of electrocardiograms, human activity and bearing vibration. With a nearest-neighbor score and a threshold calibrated on seen subjects at a nominal false-alarm rate of 5%, frozen MantisV2 embeddings yield false-alarm rates on unseen subjects of 38% on one electrocardiogram dataset and up to 92% on bearings, but the effect is small on a second electrocardiogram dataset. Calibrating on held-out subjects lowers the mean false-alarm rates to between 3% and 9%, but no method then detects more than 26% of unknown-class samples on average. Compared with randomly initialized counterparts, pretraining leads to a significantly larger rise in false alarms in 8 of 18 comparisons and a significantly smaller one in none. Subtracting a short normal reference recording of each subject from its features yields no significant gain in the area under the ROC curve (AUROC) in any of 16 cases. Adding it to the training neighbors significantly improves AUROC in 7 of 16 cases, but not detection at the calibrated threshold. Detectors of unknown classes should therefore be evaluated on unseen subjects, with false-alarm and detection rates reported together.",
+  "published": "2026-12-29",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2612.46883",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46926": {
+  "id": "2612.46926",
+  "title": "A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI",
+  "authors": [
+   "Bilal Ahmad",
+   "Moeen Sandhub",
+   "Muhammad Awais"
+  ],
+  "summary": "Automated brain tumor classification from magnetic resonance imaging (MRI) is a critical component of modern computer-aided diagnosis, yet evaluating such systems solely through aggregate accuracy risks concealing clinically dangerous failure modes. This study presents a mathematically grounded deep-learning framework for the four-class classification of brain MRI scans; glioma, meningioma, pituitary tumor, and non-tumorous images, built upon convolutional neural network (CNN) feature learning with two-phase transfer learning. Beyond standard empirical pipelines, we formalize channel-wise intensity normalization, anatomically constrained affine transformations, a two-phase differential learning-rate optimization schedule, a cost-sensitive confusion-aware regularized loss function, a Fisher-style latent representation separability index (J_\"sep\" ), and a Bayes risk-calibrated clinical decision rule. Quantitative evaluation on the balanced BRISC 2025 benchmark (6,000 T1CE MRI scans) integrates overall accuracy, per-class precision, recall, F1-score, confusion-matrix error anatomy, and one-vs-rest ROC/AUC curves. Learning-curve diagnostics verify that the model generalizes without memorization, while confusion-matrix analysis identifies the specific class pairs driving residual misclassification. The final model achieved a test accuracy of 95.9% on an independent test set, with per-class AUC values between 0.97 and 0.99, strongest sensitivity on pituitary tumors (98.0% recall), and residual confusion concentrated between morphologically overlapping glioma and meningioma lesions. These results demonstrate that clinical MRI classifiers require coupling formal mathematical rigor in optimization and representation geometry with holistic, class-wise diagnostic evaluation.",
+  "published": "2026-12-28",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.46926",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46970": {
+  "id": "2612.46970",
+  "title": "Self-improving AI successfully performs spine interventions",
+  "authors": [
+   "Blanca Inigo",
+   "Michelle Song",
+   "Zeli Ma",
+   "Samuel Blake",
+   "Jain Amit",
+   "Axel Krieger",
+   "Mathias Unberath"
+  ],
+  "summary": "A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in surgery. Here, we instead rely on agentic AI with a tool harness covering procedural knowledge and control of the physical devices. Our system formulates an execution strategy from publicly available multimodal sources, trials the strategy in physics-based simulation, and improves on both its strategy and tools by analyzing the experience traces. Without adaptation, the self-improved system transfers from simulation to the real world, executing three distinct needle-based spine interventions fully autonomously on ex vivo human specimens. We achieve 91% success rate across 23 roll-outs with no expert demonstrations and no real-world training data. Our findings suggest that agentic AI with simulation-based self-improvement offers a powerful alternative for developing autonomous capabilities.",
+  "published": "2026-12-29",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.46970",
+  "tags": [
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46971": {
+  "id": "2612.46971",
+  "title": "An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives",
+  "authors": [
+   "Maria Batrakova",
+   "Ana Miguel Simões",
+   "João Abrantes",
+   "Pedro Gouveia",
+   "João Santinha"
+  ],
+  "summary": "Objective: To develop an auditable framework and paired synthetic dataset for evaluating the conversion of rectal cancer MRI staging narratives into structured reports. Materials and Methods: A template based on European Society of Gastrointestinal and Abdominal Radiology recommendations, reviewed by a senior radiology resident, guided rule-based generation of structured records, of which 1,000 were selected by stratified sampling. To simulate reporting variation, the records incorporate conditional missing values, implicit nulls and unit conversions from cm to mm. Narratives were generated with GPT-4.1 and audited with DeepSeek-R1-0528, which rewrote those with major mismatches (n=14). Human review covered the generation rules and 20 structured-narrative pairs. Six model configurations (one proprietary, five open-weight) were scored on extracting the structured fields from a pre-release version of the corpus. Results: The released CSV file pairs 1,000 narratives with 25 structured target fields; code and metadata are open. Mean F1 ranged from 0.68 to 0.91 across the 24 categorical and numeric fields and from 0.70 to 0.91 across the mandatory subset, and cosine similarity for the single free-text field from 0.85 to 0.92; Phi-4, BioMistral-7B-DARE and Llama-3.3-70B-Instruct performed within 0.03 F1 of the proprietary baseline. Discussion: The corpus targets post-interpretation structuring of the radiologist's documented narrative and contains text only. Agreement with generated labels does not establish accuracy on real clinical narratives. Conclusion: The framework and corpus provide an openly available synthetic resource for stress-testing narrative-to-schema extraction, pending validation on real reports.",
+  "published": "2026-12-29",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2612.46971",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)",
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.46991": {
+  "id": "2612.46991",
+  "title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
+  "authors": [
+   "Yiyang Chen",
+   "Siyuan Du",
+   "Yanfeng Wang",
+   "Ya Zhang",
+   "Jiangchao Yao"
+  ],
+  "summary": "Adapting medication regimens to the evolving needs of patients with neurodegenerative diseases remains challenging. Existing approaches primarily predict medication combinations, while the integration of disease-specific medical knowledge into sequential prescription revision remains less explored. To address these limitations, we propose Stepwise Credit for Optimizing Regimen Edits (SCORE), a knowledge-guided reinforcement learning framework that integrates longitudinal patient representations with disease-specific medical knowledge to enable state-dependent prescription revision through explicit medication editing. We further develop Stepwise Group Relative Policy Optimization (Stepwise GRPO), which combines trajectory-level evaluation with fine-grained feedback on individual medication edits to improve credit assignment. Experiments on PPMI, NACC, and ADNI show that SCORE outperforms 18 representative baselines, improving Jaccard similarity over the strongest baseline in each cohort by 1.95-2.31 percentage points under balanced evaluation and 3.08-12.45 percentage points under exact-next-change evaluation. Ablation studies demonstrate the contributions of knowledge enhancement, structured prescription revision, and stepwise optimization. Further analyses characterize the trade-off between prescription agreement and predicted drug-drug interaction rates.",
+  "published": "2026-12-29",
+  "category": "cs.AI",
+  "url": "https://arxiv.org/abs/2612.46991",
+  "tags": [
+   "Other"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.47026": {
+  "id": "2612.47026",
+  "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
+  "authors": [
+   "Ankita Agarwal"
+  ],
+  "summary": "Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions. We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility. Our approach combines two complementary mechanisms in a single objective: adversarial representation learning, in which auxiliary networks attempt to recover protected attributes from the encoder representation, and a fairness-aware supervised contrastive loss that discourages the encoder from clustering patients by demographic group. Crucially, we assign an independent adversarial weight to each protected attribute, allowing gender and ethnicity bias, which differ in difficulty and prevalence, to be mitigated at different strengths. On a controlled synthetic benchmark of 2,500 patients with injected demographic bias, the method reduces the equalized-odds gap for gender from 0.43 to 0.07 and for ethnicity (Hispanic vs. non-Hispanic) from 0.32 to 0.03, while the weighted F1 of length-of-stay prediction declines from 0.60 to 0.44. The independent-weight formulation recovers single-attribute, joint, and no-adversary configurations as special cases, and an explicit accuracy-fairness selection criterion identifies the preferred operating point.",
+  "published": "2026-12-29",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2612.47026",
+  "tags": [
+   "Fairness, bias & robustness"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.47095": {
+  "id": "2612.47095",
+  "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+  "authors": [
+   "Debarghya Nandi",
+   "Trishit Mukherjee",
+   "Kunal N. Chaudhury"
+  ],
+  "summary": "In dynamic susceptibility contrast MRI, cerebral perfusion is estimated by deconvolving tissue concentration curves using an arterial input function (AIF). This is an ill-conditioned inverse problem that is commonly addressed using regularization. Motivated by advances in denoiser-driven regularization, we propose using a trained denoiser to exploit spatiotemporal correlations in tissue impulse responses. The denoiser is trained independently of the AIF-based forward model, and its residual defines the gradient of a smooth, strongly convex regularizer. We incorporate this regularizer into a model-based reconstruction framework and enforce nonnegativity of tissue responses. The resulting variational problem has a unique minimizer, which can be recovered using projected gradient descent with guaranteed linear convergence. We evaluate the method on held-out synthetic perfusion data generated from bi-exponential and pharmacokinetic models. In the nominal-AIF comparison against the reconstruction baselines, our method achieves the lowest CBF, CBV, MTT, and tissue-response NRMSE errors for both response families. Unlike the end-to-end-trained baseline, it maintains reconstruction accuracy across varying AIFs without retraining or parameter retuning.",
+  "published": "2026-12-29",
+  "category": "cs.CV",
+  "url": "https://arxiv.org/abs/2612.47095",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.47103": {
+  "id": "2612.47103",
+  "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+  "authors": [
+   "Yu Geng",
+   "Li Liu",
+   "William K. Cheung"
+  ],
+  "summary": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.",
+  "published": "2026-12-29",
+  "category": "cs.CL",
+  "url": "https://arxiv.org/abs/2612.47103",
+  "tags": [
+   "Clinical LLMs & NLP"
+  ],
+  "added": "2026-12-30"
+ },
+ "2612.47157": {
+  "id": "2612.47157",
+  "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+  "authors": [
+   "Deepti Gupta",
+   "Lulu Xie",
+   "Akshay Mhatre",
+   "Noujoud Nader",
+   "Lavanya Elluria",
+   "Jia Zou"
+  ],
+  "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.",
+  "published": "2026-12-29",
+  "category": "cs.LG",
+  "url": "https://arxiv.org/abs/2612.47157",
+  "tags": [
+   "Radiology (CT / MRI / X-ray)",
+   "Clinical LLMs & NLP",
+   "Foundation & vision-language models"
+  ],
+  "added": "2026-12-30"
  }
 }
