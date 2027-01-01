@@ -2,51 +2,51 @@
 
 Automated daily digest of new arXiv papers on **AI for medicine**: medical image segmentation, radiology, digital pathology, clinical LLMs and fairness. Updated every day by GitHub Actions.
 
-![papers](https://img.shields.io/badge/papers_tracked-1649-blue) ![updated](https://img.shields.io/badge/updated-2026--12--31-green)
+![papers](https://img.shields.io/badge/papers_tracked-1678-blue) ![updated](https://img.shields.io/badge/updated-2027--01--01-green)
 
 ## Last 30 days by topic
 
 | Topic | Papers |
 |---|---|
-| Segmentation | 193 |
-| Radiology (CT / MRI / X-ray) | 352 |
-| Digital pathology | 80 |
-| Clinical LLMs & NLP | 293 |
-| Foundation & vision-language models | 284 |
-| Fairness, bias & robustness | 202 |
-| Other | 283 |
+| Segmentation | 202 |
+| Radiology (CT / MRI / X-ray) | 362 |
+| Digital pathology | 81 |
+| Clinical LLMs & NLP | 299 |
+| Foundation & vision-language models | 288 |
+| Fairness, bias & robustness | 206 |
+| Other | 292 |
 
-## Latest papers (2026-12-31)
+## Latest papers (2027-01-01)
 
 | Paper | Topics |
 |---|---|
-| [In-context calibration enables universal motor decoding across individuals, tasks and species](https://arxiv.org/abs/2612.49156)<br><sub>Mu Nan, Changmin Chen, Chenghan Xie et al.</sub> | Other |
-| [Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions](https://arxiv.org/abs/2612.49036)<br><sub>Anthonio Oladimeji Gabriel, Dimeji Olawuyi, Oloruntoba Ajayi et al.</sub> | Clinical LLMs & NLP |
-| [ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition](https://arxiv.org/abs/2612.48923)<br><sub>Junhao Shen, Yuxin Gao, Tang Jie et al.</sub> | Radiology (CT / MRI / X-ray), Fairness, bias & robustness |
-| [Cross-Statistic Conditional Feature Transport and Uncertainty-Marginalized Fusion for Incomplete Retinal OCT](https://arxiv.org/abs/2612.48884)<br><sub>Zeyu Xu, Minghao Liu, Tang Jie et al.</sub> | Fairness, bias & robustness |
-| [FidOpt: A frictionless research exchange for biomedical imaging](https://arxiv.org/abs/2612.48856)<br><sub>Valentin Boussot, Matthew McCormick</sub> | Other |
-| [Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex](https://arxiv.org/abs/2612.48753)<br><sub>Johannes Roth, Josefine Zerbe, Heiko H. Schütt et al.</sub> | Radiology (CT / MRI / X-ray) |
-| [TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System](https://arxiv.org/abs/2612.48712)<br><sub>Lorenzo Mannocci, Francesca Naretto, Anna Monreale</sub> | Clinical LLMs & NLP |
-| ["No Errors Found": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors](https://arxiv.org/abs/2612.48673)<br><sub>Nahid Hossain, Md Faisal Kabir</sub> | Clinical LLMs & NLP |
-| [Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling](https://arxiv.org/abs/2612.48626)<br><sub>Junhao Wu, Huahui Yi, Rui Wu et al.</sub> | Other |
-| [PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374)<br><sub>Zixuan Zhang, Jinxin Zuo, Jinxiang Pang et al.</sub> | Clinical LLMs & NLP |
-| [TCGSB: Tooth Contour-Guided Schrödinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT](https://arxiv.org/abs/2612.48302)<br><sub>Yujie Liu, Haijun Yu, Kexian Xie et al.</sub> | Segmentation, Radiology (CT / MRI / X-ray) |
-| [Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries](https://arxiv.org/abs/2612.48158)<br><sub>Adi Simhi, Tal Haklay, Vineet Verma et al.</sub> | Clinical LLMs & NLP |
-| [Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior](https://arxiv.org/abs/2612.48125)<br><sub>Duo Zhang, Zhehui Yin, Jianyu Sun et al.</sub> | Clinical LLMs & NLP |
-| [SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models](https://arxiv.org/abs/2612.48084)<br><sub>Antonio Pelusi, Stefano Braghin, Alberto Trombetta</sub> | Clinical LLMs & NLP |
-| [Beyond Global Noise Matching: Regional Noise Magnitude in Low-Dose CT Robustness Assessment of Lung Nodule Detection](https://arxiv.org/abs/2612.47995)<br><sub>Andreea-Denisa Olaru, Stelian Spînu</sub> | Radiology (CT / MRI / X-ray), Fairness, bias & robustness |
-| [PRISM: A Progressive Disentanglement Framework for Robust Subgraph Learning in Alzheimer's Disease Diagnosis](https://arxiv.org/abs/2612.47923)<br><sub>Xuhui Song, Ziwei Qin, Deqing Huang et al.</sub> | Radiology (CT / MRI / X-ray), Fairness, bias & robustness |
-| [ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge](https://arxiv.org/abs/2612.47743)<br><sub>Aliaksei Kaliutau</sub> | Clinical LLMs & NLP, Foundation & vision-language models |
-| [Learning the dynamics of clinical trajectories during hospitalization](https://arxiv.org/abs/2612.47620)<br><sub>The LYNIC Project Team</sub> | Other |
-| [ClipForest: Exploiting Anatomical Continuity for Visual Token Compression in 3D Medical Images](https://arxiv.org/abs/2612.47583)<br><sub>Junyu Lu, Yueqin Diao, Hao Lin et al.</sub> | Radiology (CT / MRI / X-ray), Foundation & vision-language models |
-| [xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models](https://arxiv.org/abs/2612.47513)<br><sub>Young-Seok Kweon, Gi-Hwan Shin</sub> | Clinical LLMs & NLP, Foundation & vision-language models |
-| [LiSTAR: Comprehensive Liver Lesion Analysis from Multiphase CT through Clinical Synthesis and Report-Guided Adaptation](https://arxiv.org/abs/2612.47467)<br><sub>Hanxue Gu, Lily N. Tran, Pedro R. A. S. Bassi et al.</sub> | Segmentation, Radiology (CT / MRI / X-ray) |
-| [Beyond Saturated Validation: Auditing File Format Shortcuts and External Transfer Gaps in Paediatric Pneumonia Classifiers](https://arxiv.org/abs/2612.47371)<br><sub>Muhammad Elias Muhammadi</sub> | Radiology (CT / MRI / X-ray), Fairness, bias & robustness |
-| [ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights](https://arxiv.org/abs/2612.47363)<br><sub>Jay Desai, Srinivasan H. Sengamedu</sub> | Clinical LLMs & NLP |
-| [Less Is More: Grounding Patient Simulators in Real Conversations](https://arxiv.org/abs/2612.47347)<br><sub>Elliot Schumacher, Abhishek Sharma</sub> | Other |
-| [LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction](https://arxiv.org/abs/2612.47326)<br><sub>Yuefei Chen, Tao Jiang, Eric Chen et al.</sub> | Clinical LLMs & NLP, Fairness, bias & robustness |
+| [Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)](https://arxiv.org/abs/2612.51173)<br><sub>Zibing Wang, Mojtaba Safari, Shansong Wang et al.</sub> | Segmentation |
+| [Modeling Longitudinal Patient States with an EHR World Model](https://arxiv.org/abs/2612.51114)<br><sub>Zikun Wan, Pengcheng Qiu, Jiaen You et al.</sub> | Other |
+| [Performant and transportable risk models for coronary heart disease from EHR data](https://arxiv.org/abs/2612.51038)<br><sub>Aahlad Puli, Shreyas Bhave, Mark Goldstein et al.</sub> | Other |
+| [DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks](https://arxiv.org/abs/2612.51005)<br><sub>Xin Xing, William Gasper, Zhikai Chi et al.</sub> | Segmentation, Digital pathology, Foundation & vision-language models |
+| [Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis](https://arxiv.org/abs/2612.50884)<br><sub>Paraskevas Pegios</sub> | Radiology (CT / MRI / X-ray), Fairness, bias & robustness |
+| [Centerline-Based Discriminative Band Sequence Encoding for Chromosome Classification and Polarity Prediction](https://arxiv.org/abs/2612.50875)<br><sub>Wei-Hang Wu, Xian-Shi Zhang, Yi Lai et al.</sub> | Segmentation |
+| [Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes](https://arxiv.org/abs/2612.50801)<br><sub>Pedram Fard, Jiazi Tian, Cameron Cagan et al.</sub> | Other |
+| [Response Fingerprints: Attributing Learned Priors in Inverse Problems](https://arxiv.org/abs/2612.50786)<br><sub>Moshe Eliasof, Pietro Liò, Carola-Bibiane Schönlieb</sub> | Radiology (CT / MRI / X-ray) |
+| [Signal Distortion, ST-Segment Bias, and Waveform Adaptation in Simultaneous Wearable Smartwatch and 12-Lead Electrocardiograms](https://arxiv.org/abs/2612.50537)<br><sub>Sagnik De, Anil Kumar Gupta</sub> | Segmentation, Fairness, bias & robustness |
+| [Reading CT Like a Radiologist: Agentic Discovery of Interpretable CT Findings](https://arxiv.org/abs/2612.50501)<br><sub>Shaohui Zhang, Pedro R. A. S. Bassi, Wenxuan Li et al.</sub> | Radiology (CT / MRI / X-ray), Clinical LLMs & NLP |
+| [Checking Clinical Risk Models for Directional Reversals and Incompatible Nested Outcomes](https://arxiv.org/abs/2612.50454)<br><sub>Zhiyu Liu, Xinyu Yang</sub> | Other |
+| [Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion](https://arxiv.org/abs/2612.50407)<br><sub>Pranshu Jena, Umesh C. Pati, Pankaj Kumar Sa</sub> | Segmentation, Radiology (CT / MRI / X-ray), Fairness, bias & robustness |
+| [Delineating Metropolitan Areas from Nighttime Light Imagery via Temporally Persistent Activity Segmentation](https://arxiv.org/abs/2612.50277)<br><sub>Longhua Zou, Yunxi Qiu</sub> | Segmentation |
+| [A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels](https://arxiv.org/abs/2612.50256)<br><sub>César Acebes, Abdel Hakim Moustafa, Maite Garcia et al.</sub> | Segmentation, Radiology (CT / MRI / X-ray) |
+| [The Return of Classical Operators: Medical Image Segmentation in the LLM Era](https://arxiv.org/abs/2612.50249)<br><sub>Qing Xu, Zhen Chen</sub> | Segmentation, Radiology (CT / MRI / X-ray), Clinical LLMs & NLP |
+| [Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer](https://arxiv.org/abs/2612.50210)<br><sub>Yufeng Jiang, Mengfan Li, Ge Ren et al.</sub> | Radiology (CT / MRI / X-ray), Foundation & vision-language models |
+| [ReportCLIP: Learning 3D Brain MRI Representations from Full and Partial Radiology Reports](https://arxiv.org/abs/2612.50052)<br><sub>Junhyeok Lee, Kyu Sung Choi</sub> | Radiology (CT / MRI / X-ray), Foundation & vision-language models |
+| [Extraction and Standardisation of Vaccine Reactions from Social Media Using Large Language Models](https://arxiv.org/abs/2612.50026)<br><sub>Sedigh Khademi, Christopher Palmer, Muhammad Javed et al.</sub> | Radiology (CT / MRI / X-ray) |
+| [TARA: The Implicit Weights in Products of Anomaly Scores](https://arxiv.org/abs/2612.49874)<br><sub>Joongwon Chae, Lihui Luo, Yang Liu et al.</sub> | Other |
+| [What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work](https://arxiv.org/abs/2612.49801)<br><sub>Sushant Mehta, Edwin Chen</sub> | Other |
+| [Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job](https://arxiv.org/abs/2612.49664)<br><sub>Ali Rahbar, Shahdad Kompani</sub> | Clinical LLMs & NLP |
+| [AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning](https://arxiv.org/abs/2612.49588)<br><sub>Yibo Wang, Jisheng Dang, Bimei Wang et al.</sub> | Foundation & vision-language models |
+| [Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility](https://arxiv.org/abs/2612.49577)<br><sub>Shaona Ghosh, Jatin Nainani, Neehar Kondapaneni et al.</sub> | Other |
+| [GeneScholar: an LLM-driven gene summarization tool for biomedical research](https://arxiv.org/abs/2612.49539)<br><sub>Wuchao Liu, Jihong Guan, Shuigeng Zhou</sub> | Clinical LLMs & NLP |
+| [Sparse-ILT Densities for Spectroscopy: Recovering Lifetime Distributions in Standard-FOV Clinical PET](https://arxiv.org/abs/2612.49470)<br><sub>Aleix Boquet-Pujadas, Lars Gerchow, Carlos Vigo et al.</sub> | Other |
 
-➡️ [All 28 papers of the day](digests/2026/12/2026-12-31.md)
+➡️ [All 29 papers of the day](digests/2027/01/2027-01-01.md)
 
 ## Archive
 
